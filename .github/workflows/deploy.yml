@@ -9,9 +9,7 @@ env:
 jobs:
   test:
     container:  
-      image: node:16
-      
-      
+      image: node:16      
     environment: master
     runs-on: ubuntu-latest
     env:
